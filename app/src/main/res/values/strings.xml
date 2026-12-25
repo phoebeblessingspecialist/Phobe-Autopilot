@@ -1,0 +1,204 @@
+<resources>
+    <string name="app_name">Phobe Autopilot</string>
+    <string name="app_tagline">Read-only website monitoring</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_runs">Runs</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_account">Account</string>
+
+    <!-- Top bar titles -->
+    <string name="title_home">Phobe Autopilot</string>
+    <string name="title_monitor">Monitor Setup</string>
+    <string name="title_runs">Runs &amp; Live View</string>
+    <string name="title_network">Network</string>
+    <string name="title_account">Account</string>
+
+    <!-- Status labels -->
+    <string name="status_ready">Ready</string>
+    <string name="status_running">Running</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_healthy">Healthy</string>
+    <string name="status_slow">Slow</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_verified">Verified</string>
+    <string name="status_unverified">Unverified</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hi, %1$s</string>
+    <string name="home_greeting_subtitle">All checks are read-only and open your websites in the embedded viewer.</string>
+    <string name="home_active_monitors_count">%1$d active</string>
+    <string name="home_total_monitors_count">%1$d total</string>
+    <string name="home_toggle_monitoring">Scheduled monitoring</string>
+    <string name="home_toggle_active_desc">Checks run automatically on schedule</string>
+    <string name="home_toggle_paused_desc">All background schedules are paused</string>
+    <string name="home_new_monitor">+ New Monitor</string>
+    <string name="home_section_active_monitors">Active monitors</string>
+    <string name="home_section_upcoming_checks">Upcoming checks</string>
+    <string name="home_last_checked">Checked %1$s</string>
+    <string name="home_never_checked">Not checked yet</string>
+    <string name="home_empty_title">No monitors yet</string>
+    <string name="home_empty_subtitle">Paste any website link to open it in the viewer and schedule read-only uptime, SEO, link, and snapshot checks.</string>
+    <string name="home_empty_cta">Add your first site</string>
+    <string name="home_no_upcoming">No upcoming scheduled checks while monitoring is paused or empty.</string>
+    <string name="home_upcoming_due">Scheduled %1$s</string>
+    <string name="home_stat_uptime">Avg uptime</string>
+    <string name="home_stat_latency">Avg load</string>
+    <string name="home_stat_alerts">Alerts</string>
+    <string name="home_run_now">Run</string>
+
+    <!-- Monitor Setup -->
+    <string name="monitor_intro">Add a website you own and complete ownership verification before scheduling read-only checks.</string>
+    <string name="monitor_field_name">Site name</string>
+    <string name="monitor_field_name_hint">e.g. Company Marketing Site</string>
+    <string name="monitor_field_check_type">Check type</string>
+    <string name="monitor_type_website_check">Website Check</string>
+    <string name="monitor_type_site_crawl">Site Crawl</string>
+    <string name="monitor_type_content_change">Content Change</string>
+    <string name="monitor_type_screenshot">Screenshot</string>
+    <string name="monitor_field_url">Target URL</string>
+    <string name="monitor_field_url_hint">https://example.com</string>
+    <string name="monitor_url_error_empty">Enter a website URL starting with https://</string>
+    <string name="monitor_url_error_scheme">Only https:// (or http://) public website URLs are supported.</string>
+    <string name="monitor_url_error_invalid">Enter a valid domain name (for example, https://example.com).</string>
+    <string name="monitor_url_error_private">Localhost and private network addresses are not allowed.</string>
+    <string name="monitor_verification_title">Domain ownership verification</string>
+    <string name="monitor_verification_desc">Prove you control %1$s by placing either the verification file or meta tag on your site.</string>
+    <string name="monitor_verification_placeholder">Enter a valid Target URL above to generate your unique verification token.</string>
+    <string name="monitor_verify_method_file">Verification file</string>
+    <string name="monitor_verify_method_meta">Meta tag</string>
+    <string name="monitor_verify_file_instruction">Upload this file to:</string>
+    <string name="monitor_verify_meta_instruction">Add this tag inside &lt;head&gt; on your homepage:</string>
+    <string name="monitor_copy">Copy</string>
+    <string name="monitor_copied">Copied to clipboard</string>
+    <string name="monitor_verify_button">Verify ownership</string>
+    <string name="monitor_verifying">Verifying domain…</string>
+    <string name="monitor_verify_required_note">Ownership must be verified before you can save and start this monitor.</string>
+    <string name="monitor_verify_success">Domain verified! You can now save and start monitoring.</string>
+    <string name="monitor_verify_failed">Token not found at %1$s. Ensure the file or meta tag is live and publicly reachable over HTTPS.</string>
+    <string name="monitor_field_viewport">Viewport</string>
+    <string name="monitor_viewport_mobile">Mobile</string>
+    <string name="monitor_viewport_desktop">Desktop</string>
+    <string name="monitor_viewport_both">Both</string>
+    <string name="monitor_field_duration">Max run duration</string>
+    <string name="monitor_duration_value">%1$d min</string>
+    <string name="monitor_field_frequency">Frequency</string>
+    <string name="monitor_freq_once">Once</string>
+    <string name="monitor_freq_hourly">Hourly</string>
+    <string name="monitor_freq_daily">Daily</string>
+    <string name="monitor_freq_weekly">Weekly</string>
+    <string name="monitor_field_notifications">Notifications</string>
+    <string name="monitor_notify_failure">On failure</string>
+    <string name="monitor_notify_content_change">On content change</string>
+    <string name="monitor_notify_weekly_report">Weekly report</string>
+    <string name="monitor_save_start">Save and Start</string>
+    <string name="monitor_saved_message">Monitor saved and scheduled.</string>
+    <string name="monitor_readonly_badge">Read-only monitoring · Paste any website URL</string>
+
+    <!-- Runs -->
+    <string name="runs_tab_live">Live view</string>
+    <string name="runs_tab_history">History</string>
+    <string name="runs_export_csv">Export CSV</string>
+    <string name="runs_export_empty">No check results to export yet.</string>
+    <string name="runs_export_success">CSV exported to %1$s</string>
+    <string name="runs_export_failed">Could not export CSV: %1$s</string>
+    <string name="runs_start_live">Start Live Check</string>
+    <string name="runs_stop_live">Stop</string>
+    <string name="runs_live_viewport">Viewport: %1$s</string>
+    <string name="runs_live_started">Started: %1$s</string>
+    <string name="runs_live_count">Runs: %1$d</string>
+    <string name="runs_live_blocked_banner">Blocked external domain: %1$s</string>
+    <string name="runs_select_monitor">Monitor</string>
+    <string name="runs_empty_title">No runs recorded yet</string>
+    <string name="runs_empty_subtitle">Start a live read-only check or wait for a scheduled WorkManager run to inspect response time, SEO tags, and links.</string>
+    <string name="runs_detail_title">Run details</string>
+    <string name="runs_detail_page_title">Page title</string>
+    <string name="runs_detail_meta_desc">Meta description</string>
+    <string name="runs_detail_headings">Headings</string>
+    <string name="runs_detail_broken_links">Broken links (%1$d)</string>
+    <string name="runs_detail_no_broken_links">No broken internal links detected.</string>
+    <string name="runs_detail_content_status">Content change</string>
+    <string name="runs_detail_content_changed">Changes detected compared to previous snapshot.</string>
+    <string name="runs_detail_content_unchanged">Matches previous snapshot.</string>
+    <string name="runs_detail_screenshot">Captured screenshot</string>
+    <string name="runs_detail_error">Error</string>
+    <string name="runs_detail_response">Response: %1$d ms · HTTP %2$d</string>
+    <string name="runs_detail_none">—</string>
+    <string name="runs_run_check_now">Run background check</string>
+    <string name="runs_delete_monitor">Delete monitor</string>
+    <string name="runs_delete_confirm_title">Delete monitor?</string>
+    <string name="runs_delete_confirm_body">This removes %1$s, cancels its WorkManager schedule, and deletes its saved check history.</string>
+    <string name="runs_capture_snapshot">Capture screenshot</string>
+    <string name="runs_readonly_note">JavaScript read-only inspection only · External domains blocked</string>
+
+    <!-- Network -->
+    <string name="network_intro">Select the outbound connection used for checks and verification. No automatic proxy rotation is performed.</string>
+    <string name="network_add_connection">Add Connection</string>
+    <string name="network_edit_connection">Edit Connection</string>
+    <string name="network_test_connection">Test connection</string>
+    <string name="network_testing">Testing…</string>
+    <string name="network_active">Active</string>
+    <string name="network_use_this">Use</string>
+    <string name="network_type_none">None (Direct)</string>
+    <string name="network_type_http">HTTP</string>
+    <string name="network_type_socks5">SOCKS5</string>
+    <string name="network_field_label">Connection name</string>
+    <string name="network_field_type">Type</string>
+    <string name="network_field_host">Host</string>
+    <string name="network_field_port">Port</string>
+    <string name="network_field_username">Username (optional)</string>
+    <string name="network_field_password">Password (optional)</string>
+    <string name="network_test_success">Connection reachable (%1$d ms)</string>
+    <string name="network_test_failed">Connection failed: %1$s</string>
+    <string name="network_unconfigured">Not configured</string>
+    <string name="network_delete">Delete</string>
+
+    <!-- Account -->
+    <string name="account_profile_section">Profile</string>
+    <string name="account_edit_profile">Edit profile</string>
+    <string name="account_name">Name</string>
+    <string name="account_email">Email</string>
+    <string name="account_settings_section">Preferences</string>
+    <string name="account_dark_mode">Dark mode</string>
+    <string name="account_dark_mode_desc">Switch between light and dark theme</string>
+    <string name="account_notifications_enabled">Enable notifications</string>
+    <string name="account_notifications_desc">Allow failure, content change, and report alerts</string>
+    <string name="account_default_interval">Default check interval</string>
+    <string name="account_reports_section">Weekly reports</string>
+    <string name="account_generate_report">Generate report now</string>
+    <string name="account_no_reports">No weekly reports generated yet.</string>
+    <string name="account_download">Download</string>
+    <string name="account_legal_section">Privacy &amp; data</string>
+    <string name="account_privacy_policy">Privacy Policy</string>
+    <string name="account_terms">Terms of Use</string>
+    <string name="account_delete_data">Delete my data</string>
+    <string name="account_delete_data_title">Delete all local data?</string>
+    <string name="account_delete_data_body">This permanently clears all monitors, run history, screenshots, weekly reports, custom proxy settings, and cancels all scheduled checks on this device.</string>
+    <string name="account_data_deleted">All local monitoring data has been deleted.</string>
+    <string name="account_about_section">About</string>
+    <string name="account_version">Version %1$s</string>
+    <string name="account_support">Support &amp; documentation</string>
+    <string name="account_privacy_body">Phobe Autopilot stores all monitors, check history, snapshots, and optional proxy settings locally on your device using Room and DataStore. Network requests go only to websites you add, using OkHttp and an allowlisted WebView. The app never sends fake traffic, clicks ads, submits forms, or rotates proxies.</string>
+    <string name="account_terms_body">You may monitor only websites you own or have written authorization to inspect. You are responsible for respecting robots policies, rate limits, and applicable laws. Automated evasion, scraping protected data, or unauthorized probing is prohibited.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Website Monitoring Alerts</string>
+    <string name="notif_channel_desc">Alerts for failed checks, content changes, and weekly reports</string>
+    <string name="notif_failed_title">%1$s check failed</string>
+    <string name="notif_failed_body">Status %1$s — %2$s</string>
+    <string name="notif_change_title">%1$s content changed</string>
+    <string name="notif_change_body">Updated content snapshot detected (%1$d ms).</string>
+    <string name="notif_report_title">Weekly report ready</string>
+    <string name="notif_report_body">%1$d checks analyzed · %.1f%% average uptime</string>
+
+    <!-- Common actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_ok">OK</string>
+</resources>

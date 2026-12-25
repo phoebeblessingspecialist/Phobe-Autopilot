@@ -1,0 +1,6 @@
+{
+  "name": "Phobe Autopilot",
+  "description": "Read-only website monitoring app with domain ownership verification, scheduled WorkManager checks, embedded allowlisted WebView, reports, and proxy profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
